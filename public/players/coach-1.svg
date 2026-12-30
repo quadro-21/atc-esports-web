@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <radialGradient id="cbg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#281645"/>
+      <stop offset="55%" stop-color="#140D22"/>
+      <stop offset="100%" stop-color="#0B0714"/>
+    </radialGradient>
+    <linearGradient id="cskin" x1="140" y1="60" x2="225" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDB294"/>
+      <stop offset="100%" stop-color="#9A6D54"/>
+    </linearGradient>
+    <linearGradient id="cjacket" x1="70" y1="185" x2="290" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1630"/>
+      <stop offset="100%" stop-color="#0A0712"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="360" fill="url(#cbg)"/>
+  <!-- Subtle purple vertical light rays -->
+  <path d="M0 0 L120 0 L65 360 L0 360 Z" fill="#A020F0" opacity="0.06"/>
+  <path d="M240 0 L360 0 L360 360 L295 360 Z" fill="#A020F0" opacity="0.08"/>
+
+  <!-- Coach Shoulders & Zip-Up Team Jacket -->
+  <path d="M52 360 L66 254 C74 222 110 202 146 196 L214 196 C250 202 286 222 294 254 L308 360 Z" fill="url(#cjacket)" stroke="#A020F0" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Purple Collar Trim & Center Zip -->
+  <path d="M142 196 L180 250 L218 196 L208 188 L180 226 L152 188 Z" fill="#9333EA"/>
+  <path d="M150 188 L180 226 L210 188 L206 180 L154 180 Z" fill="#0A0712"/>
+  <line x1="180" y1="248" x2="180" y2="360" stroke="#C76BFF" stroke-width="2.5" stroke-opacity="0.7"/>
+  <!-- Team Badge on Chest -->
+  <g transform="translate(218 258) scale(0.36)">
+    <path d="M0 44 L22 0 L34 0 L28 44 Z M39 44 L44 0 L58 0 L54 44 Z M66 44 L70 8 L96 8 L94 20 L80 20 L78 32 L92 32 L90 44 Z" fill="#C76BFF"/>
+  </g>
+  <!-- Staff Lanyard -->
+  <path d="M158 198 L174 294 M202 198 L186 294" stroke="#A020F0" stroke-width="3" stroke-opacity="0.75"/>
+  <rect x="166" y="294" width="28" height="36" rx="4" fill="#1C1232" stroke="#C76BFF" stroke-width="1.5"/>
+
+  <!-- Neck -->
+  <path d="M156 160 L156 198 C168 214 192 214 204 198 L204 160 Z" fill="url(#cskin)"/>
+  <!-- Ears -->
+  <ellipse cx="132" cy="126" rx="8" ry="14" fill="#AD7F65"/>
+  <ellipse cx="228" cy="126" rx="8" ry="14" fill="#AD7F65"/>
+  <!-- Head -->
+  <path d="M135 108 C135 66 225 66 225 108 C225 148 206 180 180 182 C154 180 135 148 135 108 Z" fill="url(#cskin)"/>
+  <!-- Neat Beard -->
+  <path d="M139 140 C142 168 158 184 180 184 C202 184 218 168 221 140 C216 156 204 164 180 164 C156 164 144 156 139 140 Z" fill="#1E1529" opacity="0.88"/>
+  <!-- Hair -->
+  <path d="M134 112 C132 70 152 46 180 46 C208 46 228 70 226 112 C222 92 212 78 198 76 L162 76 C148 78 138 92 134 112 Z" fill="#181122"/>
+  <!-- Eyes & Composed Expression -->
+  <path d="M148 112 L171 114" stroke="#181122" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M189 114 L212 112" stroke="#181122" stroke-width="3.6" stroke-linecap="round"/>
+  <ellipse cx="160" cy="122" rx="4.5" ry="3.2" fill="#191122"/>
+  <ellipse cx="200" cy="122" rx="4.5" ry="3.2" fill="#191122"/>
+  <path d="M180 120 L177 142 Q180 145 184 142" stroke="#8C624A" stroke-width="2" fill="none"/>
+  <path d="M168 158 L192 158" stroke="#D5A68C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

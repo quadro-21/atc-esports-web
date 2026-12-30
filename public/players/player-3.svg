@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="fade3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="84%" stop-color="white"/>
+      <stop offset="100%" stop-color="black"/>
+    </linearGradient>
+    <mask id="m3"><rect width="420" height="560" fill="url(#fade3)"/></mask>
+    <linearGradient id="jersey3" x1="70" y1="205" x2="355" y2="555" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#201533"/>
+      <stop offset="50%" stop-color="#110B1E"/>
+      <stop offset="100%" stop-color="#07050C"/>
+    </linearGradient>
+    <linearGradient id="purple3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C76BFF"/>
+      <stop offset="50%" stop-color="#A020F0"/>
+      <stop offset="100%" stop-color="#4A0E7A"/>
+    </linearGradient>
+    <linearGradient id="skin3" x1="160" y1="80" x2="265" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECC7AE"/>
+      <stop offset="55%" stop-color="#CEA082"/>
+      <stop offset="100%" stop-color="#A1745A"/>
+    </linearGradient>
+    <radialGradient id="rim3" cx="50%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#9333EA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g mask="url(#m3)">
+    <ellipse cx="210" cy="240" rx="145" ry="185" fill="url(#rim3)"/>
+
+    <!-- Torso (Relaxed shoulders-forward pose) -->
+    <path d="M96 254 C122 228 158 216 178 210 L242 210 C264 216 300 228 324 254 C350 284 366 340 356 410 L338 560 L82 560 L64 410 C54 340 70 284 96 254 Z" fill="url(#jersey3)"/>
+    <path d="M96 254 C122 228 158 216 178 210 M242 210 C264 216 300 228 324 254 C350 284 366 340 356 410" stroke="#C76BFF" stroke-width="2.6" stroke-opacity="0.88"/>
+    <path d="M64 410 C54 340 70 284 96 254" stroke="#A020F0" stroke-width="2" stroke-opacity="0.72"/>
+
+    <!-- Bold ATC Purple Shoulder Stripes -->
+    <path d="M94 260 L158 220 L174 262 L106 326 Z" fill="url(#purple3)"/>
+    <path d="M326 260 L262 220 L246 262 L314 326 Z" fill="url(#purple3)"/>
+    <path d="M126 308 L210 358 L294 308 L294 326 L210 376 L126 326 Z" fill="url(#purple3)" opacity="0.34"/>
+    <path d="M168 210 L210 262 L252 210 L242 204 L210 240 L178 204 Z" fill="#A020F0"/>
+    <path d="M178 204 L210 240 L242 204 L236 194 L184 194 Z" fill="#08060D"/>
+
+    <!-- ATC Chest Crest -->
+    <g transform="translate(240 274) scale(0.46)">
+      <path d="M0 44 L22 0 L34 0 L28 44 Z M39 44 L44 0 L58 0 L54 44 Z M66 44 L70 8 L96 8 L94 20 L80 20 L78 32 L92 32 L90 44 Z" fill="#C76BFF"/>
+    </g>
+
+    <!-- Neck -->
+    <path d="M180 182 L180 218 C194 236 226 236 240 218 L240 182 Z" fill="url(#skin3)"/>
+    <path d="M180 190 C196 208 224 208 240 190 L240 206 C224 222 196 222 180 206 Z" fill="#784E3A" opacity="0.45"/>
+
+    <!-- Ears -->
+    <ellipse cx="150" cy="144" rx="10" ry="17" fill="#BF8F73"/>
+    <ellipse cx="270" cy="144" rx="10" ry="17" fill="#BF8F73"/>
+
+    <!-- Head -->
+    <path d="M154 122 C154 78 266 78 266 122 C266 168 242 205 210 207 C178 205 154 168 154 122 Z" fill="url(#skin3)"/>
+
+    <!-- Medium Textured Messy Hair -->
+    <path d="M142 138 C134 86 154 42 212 40 C266 42 288 86 278 140 C272 118 264 102 252 96 L236 112 L222 92 L202 110 L186 90 L166 108 C154 114 148 126 142 138 Z" fill="#1D1429"/>
+    <path d="M162 62 C192 42 232 42 256 64 C232 58 190 58 162 62 Z" fill="#7E22CE" opacity="0.4"/>
+
+    <!-- Youthful Half-Smile -->
+    <path d="M170 128 Q186 122 199 127" stroke="#22172F" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M221 127 Q234 122 250 128" stroke="#22172F" stroke-width="3.8" stroke-linecap="round"/>
+    <ellipse cx="185" cy="139" rx="6" ry="4" fill="#1B1324"/>
+    <ellipse cx="235" cy="139" rx="6" ry="4" fill="#1B1324"/>
+    <circle cx="187" cy="138" r="1.5" fill="#F3E8FF"/>
+    <circle cx="237" cy="138" r="1.5" fill="#F3E8FF"/>
+    <path d="M210 138 L206 161 Q210 165 215 161" stroke="#A0745A" stroke-width="2.2" fill="none"/>
+    <path d="M192 178 Q210 187 228 175" stroke="#754938" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Arms slightly tucked at waist -->
+    <path d="M74 358 L122 396 L112 520 L68 480 Z" fill="#180F28" stroke="#3D1C66" stroke-width="2"/>
+    <path d="M346 358 L298 396 L308 520 L352 480 Z" fill="#180F28" stroke="#3D1C66" stroke-width="2"/>
+    <path d="M76 376 L116 404 L114 418 L72 392 Z" fill="#C76BFF" opacity="0.8"/>
+    <path d="M344 376 L304 404 L306 418 L348 392 Z" fill="#C76BFF" opacity="0.8"/>
+    <!-- Subtle skin wrists -->
+    <path d="M114 432 C126 420 144 426 142 444 L132 510 L108 504 Z" fill="url(#skin3)" opacity="0.88"/>
+    <path d="M306 432 C294 420 276 426 278 444 L288 510 L312 504 Z" fill="#C49679" opacity="0.88"/>
+  </g>
+</svg>

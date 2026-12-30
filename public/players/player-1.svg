@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="fade1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="84%" stop-color="white"/>
+      <stop offset="100%" stop-color="black"/>
+    </linearGradient>
+    <mask id="m1"><rect width="420" height="560" fill="url(#fade1)"/></mask>
+    <linearGradient id="jersey1" x1="60" y1="210" x2="360" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1430"/>
+      <stop offset="48%" stop-color="#120C1F"/>
+      <stop offset="100%" stop-color="#09060F"/>
+    </linearGradient>
+    <linearGradient id="purpleAccent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C76BFF"/>
+      <stop offset="50%" stop-color="#A020F0"/>
+      <stop offset="100%" stop-color="#581C87"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="160" y1="80" x2="265" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5BFA4"/>
+      <stop offset="55%" stop-color="#C99B7E"/>
+      <stop offset="100%" stop-color="#9E7158"/>
+    </linearGradient>
+    <linearGradient id="hair1" x1="150" y1="45" x2="270" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D243B"/>
+      <stop offset="100%" stop-color="#100B18"/>
+    </linearGradient>
+    <radialGradient id="rim1" cx="50%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#A020F0" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A020F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sleeve1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#2E1065"/>
+    </linearGradient>
+  </defs>
+  <g mask="url(#m1)">
+    <!-- Soft violet backlight behind silhouette -->
+    <ellipse cx="210" cy="240" rx="145" ry="185" fill="url(#rim1)"/>
+
+    <!-- Torso / Jersey Base (Broad confident shoulders, arms crossed) -->
+    <path d="M98 258 C122 232 158 219 178 212 L242 212 C262 219 298 232 322 258 C346 286 364 338 358 398 L338 560 L82 560 L62 398 C56 338 74 286 98 258 Z" fill="url(#jersey1)"/>
+    <!-- Crisp purple rim stroke on shoulders -->
+    <path d="M98 258 C122 232 158 219 178 212 M242 212 C262 219 298 232 322 258 C346 286 364 338 358 398" stroke="#C76BFF" stroke-width="2.5" stroke-opacity="0.85"/>
+    <path d="M62 398 C56 338 74 286 98 258" stroke="#A020F0" stroke-width="2" stroke-opacity="0.7"/>
+
+    <!-- Geometric Shoulder Panels (ATC Signature) -->
+    <path d="M92 268 L156 226 L176 266 L108 332 Z" fill="url(#purpleAccent1)" opacity="0.92"/>
+    <path d="M328 268 L264 226 L244 266 L312 332 Z" fill="url(#purpleAccent1)" opacity="0.92"/>
+    <path d="M108 292 L166 250 L174 264 L116 308 Z" fill="#0B0713" opacity="0.45"/>
+    <path d="M312 292 L254 250 L246 264 L304 308 Z" fill="#0B0713" opacity="0.45"/>
+
+    <!-- Jersey Diagonal Chest Chevrons -->
+    <path d="M132 318 L210 368 L288 318 L288 338 L210 388 L132 338 Z" fill="url(#purpleAccent1)" opacity="0.32"/>
+    <path d="M148 298 L210 338 L272 298" stroke="#C76BFF" stroke-width="2" stroke-opacity="0.5"/>
+
+    <!-- V-Neck Collar -->
+    <path d="M168 212 L210 264 L252 212 L240 206 L210 242 L180 206 Z" fill="#A020F0"/>
+    <path d="M178 206 L210 242 L242 206 L236 196 L184 196 Z" fill="#09060E"/>
+
+    <!-- Stylized ATC Chest Crest -->
+    <g transform="translate(242 276) scale(0.46)">
+      <path d="M0 44 L22 0 L34 0 L28 44 Z M39 44 L44 0 L58 0 L54 44 Z M66 44 L70 8 L96 8 L94 20 L80 20 L78 32 L92 32 L90 44 Z" fill="#C76BFF"/>
+    </g>
+
+    <!-- Neck -->
+    <path d="M180 184 L180 218 C192 238 228 238 240 218 L240 184 Z" fill="url(#skin1)"/>
+    <path d="M180 190 C196 210 224 210 240 190 L240 206 C222 222 198 222 180 206 Z" fill="#704935" opacity="0.5"/>
+
+    <!-- Ears -->
+    <ellipse cx="149" cy="144" rx="10" ry="18" fill="#B6876B"/>
+    <ellipse cx="271" cy="144" rx="10" ry="18" fill="#B6876B"/>
+
+    <!-- Head -->
+    <path d="M153 122 C153 76 267 76 267 122 C267 166 244 206 210 208 C176 206 153 166 153 122 Z" fill="url(#skin1)"/>
+    <!-- Subtle facial shading -->
+    <path d="M164 166 C182 196 238 196 256 166 C244 198 226 208 210 208 C194 208 176 198 164 166 Z" fill="#8C6048" opacity="0.28"/>
+
+    <!-- Wavy Dark Hair -->
+    <path d="M148 126 C146 72 174 44 212 44 C252 44 274 72 272 126 C265 102 254 88 236 86 C214 96 190 96 172 86 C158 92 152 108 148 126 Z" fill="url(#hair1)"/>
+    <path d="M164 62 C186 48 224 44 252 60 C236 56 206 54 164 62 Z" fill="#6D4B8C" opacity="0.45"/>
+
+    <!-- Eyebrows, Eyes, Nose, Confident Smirk -->
+    <path d="M170 124 Q186 118 199 124" stroke="#1E142A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M221 124 Q234 118 250 124" stroke="#1E142A" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="185" cy="136" rx="6" ry="4" fill="#1C1426"/>
+    <ellipse cx="235" cy="136" rx="6" ry="4" fill="#1C1426"/>
+    <circle cx="187" cy="135" r="1.5" fill="#E9D5FF"/>
+    <circle cx="237" cy="135" r="1.5" fill="#E9D5FF"/>
+    <path d="M210 136 L206 160 Q210 164 215 160" stroke="#9B6E54" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M194 176 Q212 183 229 173" stroke="#6E4432" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Sleek Thin Esports Glasses -->
+    <rect x="165" y="126" width="38" height="22" rx="6" stroke="#C76BFF" stroke-width="2.6" fill="#A020F0" fill-opacity="0.1"/>
+    <rect x="217" y="126" width="38" height="22" rx="6" stroke="#C76BFF" stroke-width="2.6" fill="#A020F0" fill-opacity="0.1"/>
+    <path d="M203 135 L217 135" stroke="#C76BFF" stroke-width="2.4"/>
+    <path d="M153 134 L165 134 M255 134 L267 134" stroke="#C76BFF" stroke-width="2"/>
+    <path d="M171 130 L184 144" stroke="white" stroke-opacity="0.28" stroke-width="2"/>
+
+    <!-- Crossed Arms Foreground -->
+    <path d="M74 374 C92 342 138 332 192 356 L300 400 C328 412 342 440 318 468 L224 468 L90 432 C68 424 62 396 74 374 Z" fill="#170F26" stroke="#3B1D63" stroke-width="2"/>
+    <path d="M346 374 C328 342 282 332 228 356 L120 400 C92 412 78 440 102 468 L210 472 L332 432 C354 424 358 396 346 374 Z" fill="#1C122E" stroke="#C76BFF" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- Sleeve violet bands -->
+    <path d="M70 370 L118 350 L126 364 L78 386 Z" fill="url(#sleeve1)"/>
+    <path d="M350 370 L302 350 L294 364 L342 386 Z" fill="url(#sleeve1)"/>
+    <!-- Forearm skin highlight -->
+    <path d="M128 398 L212 366 C234 358 258 370 250 390 L184 426 L128 420 Z" fill="url(#skin1)" opacity="0.9"/>
+    <path d="M292 398 L216 370 C196 364 180 378 190 396 L248 428 L292 420 Z" fill="#C29478"/>
+  </g>
+</svg>

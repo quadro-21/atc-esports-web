@@ -1,0 +1,381 @@
+{
+  "adminPin": "atc2026",
+  "org": {
+    "name": "ATC ESPORTS",
+    "shortName": "ATC",
+    "hashtag": "#ATCWIN",
+    "slogan": "SAHNEYİ ELE GEÇİR.",
+    "subSlogan": "VALORANT · PUBG · MOBILE LEGENDS",
+    "description": "ATC Esports; disiplin, hız ve takım sinerjisiyle Türkiye ve Avrupa sahnesinde VALORANT, PUBG ve Mobile Legends: Bang Bang branşlarında mücadele eden yeni nesil espor organizasyonudur. Her raundda standartları yeniden tanımlamak için sahnedeyiz.",
+    "logoUrl": "/brand/atc-logo.png",
+    "foundedYear": 2024,
+    "location": "İstanbul, Türkiye",
+    "email": "iletisim@atcesports.com",
+    "stats": [
+      { "label": "Aktif Branş", "value": "3" },
+      { "label": "Turnuva Zaferi", "value": "14" },
+      { "label": "Kazanma Oranı", "value": "%71" },
+      { "label": "Topluluk Üyesi", "value": "18K+" }
+    ],
+    "socials": {
+      "instagram": "https://instagram.com/atcesports",
+      "twitter": "https://x.com/atcesports",
+      "twitch": "https://twitch.tv/atcesports",
+      "youtube": "https://youtube.com/@atcesports",
+      "discord": "https://discord.gg/atcesports",
+      "tiktok": "https://tiktok.com/@atcesports"
+    }
+  },
+  "instagram": {
+    "username": "atcesports",
+    "mode": "auto",
+    "beholdFeedUrl": "",
+    "accessToken": "",
+    "syncIntervalMinutes": 5,
+    "maxPosts": 12
+  },
+  "branches": [
+    {
+      "slug": "valorant",
+      "name": "VALORANT",
+      "displayTitle": "ATC ESPORTS - VALORANT",
+      "tagline": "Yüksek tempo, kusursuz sinerji ve agresif taktik oyun.",
+      "active": true,
+      "players": [
+        {
+          "id": "val-1",
+          "ign": "VEXA",
+          "fullName": "Kerem Demir",
+          "role": "Duelist",
+          "image": "/players/player-1.svg",
+          "country": "TR",
+          "signature": "Jett · Raze",
+          "bio": "Açılış düellolarında agresif girişleri ve keskin refleksleriyle takımın skor yükünü üstleniyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "val-2",
+          "ign": "KAIRO",
+          "fullName": "Emre Yılmaz",
+          "role": "IGL / Initiator",
+          "image": "/players/player-2.svg",
+          "country": "TR",
+          "signature": "Sova · Fade",
+          "bio": "Raund içi kararları ve bilgi odaklı oyun kurgusuyla takımın saha içi beyni.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "val-3",
+          "ign": "NYXON",
+          "fullName": "Arda Kaya",
+          "role": "Controller",
+          "image": "/players/player-3.svg",
+          "country": "TR",
+          "signature": "Omen · Viper",
+          "bio": "Kritik smoke zamanlamaları ve 1vX clutch performanslarıyla maçları çeviren isim.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "val-4",
+          "ign": "RIFT",
+          "fullName": "Mert Şahin",
+          "role": "Sentinel",
+          "image": "/players/player-4.svg",
+          "country": "TR",
+          "signature": "Killjoy · Cypher",
+          "bio": "Savunmada geçilmez site tutuşları ve sabırlı flank kontrolüyle güven veriyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "val-5",
+          "ign": "ZENO",
+          "fullName": "Caner Aksoy",
+          "role": "Flex / Initiator",
+          "image": "/players/player-5.svg",
+          "country": "TR",
+          "signature": "Skye · Breach",
+          "bio": "Her haritaya uyum sağlayan esnek ajan havuzu ve kusursuz destek oyunlarıyla öne çıkıyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        }
+      ],
+      "management": [
+        {
+          "id": "val-st-1",
+          "fullName": "Burak Özkan",
+          "ign": "VORTEX",
+          "role": "Head Coach",
+          "image": "/players/coach-1.svg"
+        },
+        {
+          "id": "val-st-2",
+          "fullName": "Deniz Aydın",
+          "ign": "KRONO",
+          "role": "Assistant Coach & Analyst",
+          "image": "/players/coach-1.svg"
+        },
+        {
+          "id": "val-st-3",
+          "fullName": "Selin Karaca",
+          "ign": "NOVA",
+          "role": "Team Manager",
+          "image": "/players/coach-1.svg"
+        }
+      ]
+    },
+    {
+      "slug": "pubg",
+      "name": "PUBG",
+      "displayTitle": "ATC ESPORTS - PUBG",
+      "tagline": "Doğru rotasyon, keskin pozisyonlama ve final çemberi hakimiyeti.",
+      "active": true,
+      "players": [
+        {
+          "id": "pubg-1",
+          "ign": "APEX",
+          "fullName": "Yiğit Arslan",
+          "role": "IGL / Scout",
+          "image": "/players/player-2.svg",
+          "country": "TR",
+          "signature": "Beryl M762 · Mini14",
+          "bio": "Çember okumaları ve güvenli rotasyon kararlarıyla ekibi sürekli ilk üçe taşıyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "pubg-2",
+          "ign": "LYNX",
+          "fullName": "Tuna Çelik",
+          "role": "Entry Fragger",
+          "image": "/players/player-1.svg",
+          "country": "TR",
+          "signature": "AUG · Mk12",
+          "bio": "Yakın mesafe compound baskınlarında takımın ilk vuruş gücü.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "pubg-3",
+          "ign": "SHADE",
+          "fullName": "Oğuzhan Eren",
+          "role": "Assaulter",
+          "image": "/players/player-4.svg",
+          "country": "TR",
+          "signature": "M416 · DBS",
+          "bio": "Yüksek hasar ortalaması ve takım savaşlarındaki soğukkanlılığıyla tanınıyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "pubg-4",
+          "ign": "SOLAR",
+          "fullName": "Berkay Yıldız",
+          "role": "Support / Sniper",
+          "image": "/players/player-5.svg",
+          "country": "TR",
+          "signature": "Kar98k · SLR",
+          "bio": "Uzun mesafe açıları ve zamanında smoke desteğiyle takımın kalkanı.",
+          "socials": { "instagram": "", "twitter": "" }
+        }
+      ],
+      "management": [
+        {
+          "id": "pubg-st-1",
+          "fullName": "Hakan Tunç",
+          "ign": "IRON",
+          "role": "Head Coach",
+          "image": "/players/coach-1.svg"
+        },
+        {
+          "id": "pubg-st-2",
+          "fullName": "Efe Kılıç",
+          "ign": "VECTOR",
+          "role": "Team Manager",
+          "image": "/players/coach-1.svg"
+        }
+      ]
+    },
+    {
+      "slug": "mlbb",
+      "name": "MOBILE LEGENDS",
+      "displayTitle": "ATC ESPORTS - MOBILE LEGENDS",
+      "tagline": "Land of Dawn'da agresif draft, hızlı makro ve kusursuz teamfight.",
+      "active": true,
+      "players": [
+        {
+          "id": "mlbb-1",
+          "ign": "KYRO",
+          "fullName": "Alperen Doğan",
+          "role": "Jungler",
+          "image": "/players/player-3.svg",
+          "country": "TR",
+          "signature": "Ling · Hayabusa",
+          "bio": "Retribution zamanlamaları ve yüksek mobilitesiyle objektif savaşlarının lideri.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "mlbb-2",
+          "ign": "DRAKE",
+          "fullName": "Furkan Tekin",
+          "role": "EXP Laner",
+          "image": "/players/player-4.svg",
+          "country": "TR",
+          "signature": "Yu Zhong · Arlott",
+          "bio": "Takım savaşlarında ön safları yaran ve arka saflara baskı kuran deneyimli koridor oyuncusu.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "mlbb-3",
+          "ign": "LUXEN",
+          "fullName": "Eren Polat",
+          "role": "Mid Laner",
+          "image": "/players/player-1.svg",
+          "country": "TR",
+          "signature": "Valentina · Pharsa",
+          "bio": "Harita kontrolü ve hızlı rotasyonlarıyla her koridora üstünlük sağlıyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "mlbb-4",
+          "ign": "VEYRON",
+          "fullName": "Umut Koç",
+          "role": "Gold Laner",
+          "image": "/players/player-5.svg",
+          "country": "TR",
+          "signature": "Beatrix · Claude",
+          "bio": "Oyun sonu yüksek hasar çıktısı ve kusursuz pozisyon almasıyla maç kazandırıyor.",
+          "socials": { "instagram": "", "twitter": "" }
+        },
+        {
+          "id": "mlbb-5",
+          "ign": "ORBIT",
+          "fullName": "Kaan Öztürk",
+          "role": "Roamer",
+          "image": "/players/player-2.svg",
+          "country": "TR",
+          "signature": "Tigreal · Chou",
+          "bio": "Takımın görüş üstünlüğünü kuran ve maç bitiren iniciator hamlelerin mimarı.",
+          "socials": { "instagram": "", "twitter": "" }
+        }
+      ],
+      "management": [
+        {
+          "id": "mlbb-st-1",
+          "fullName": "Serkan Yalçın",
+          "ign": "ATLAS",
+          "role": "Head Coach & Drafter",
+          "image": "/players/coach-1.svg"
+        },
+        {
+          "id": "mlbb-st-2",
+          "fullName": "Emircan Sarı",
+          "ign": "PULSE",
+          "role": "Analyst",
+          "image": "/players/coach-1.svg"
+        }
+      ]
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "trn-val-1",
+      "game": "valorant",
+      "name": "ATC Winter Clash — Türkiye Elemeleri",
+      "organizer": "Anatolia Esports League",
+      "status": "live",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-05",
+      "prizePool": "₺250.000",
+      "format": "Double Elimination · Bo3 / Bo5",
+      "placement": "Üst Grup Finali",
+      "streamUrl": "https://twitch.tv/atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": [
+        { "opponent": "Ironclad TR", "scoreUs": 2, "scoreThem": 0, "mapOrStage": "Çeyrek Final · Bo3", "result": "win", "date": "2026-12-28" },
+        { "opponent": "Crimson Five", "scoreUs": 2, "scoreThem": 1, "mapOrStage": "Yarı Final · Bo3", "result": "win", "date": "2026-12-29" },
+        { "opponent": "Valkyrie Squad", "scoreUs": 0, "scoreThem": 0, "mapOrStage": "Üst Grup Finali · 20:00", "result": "upcoming", "date": "2026-12-31" }
+      ]
+    },
+    {
+      "id": "trn-pubg-1",
+      "game": "pubg",
+      "name": "PUBG Anatolia Masters — Sezon 4",
+      "organizer": "Anatolia Gaming",
+      "status": "upcoming",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-26",
+      "prizePool": "₺180.000",
+      "format": "16 Takım · 18 Maç (Erangel / Miramar)",
+      "placement": "Davetli Takım",
+      "streamUrl": "https://twitch.tv/atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": [
+        { "opponent": "Lobi A — 1. Hafta", "scoreUs": 0, "scoreThem": 0, "mapOrStage": "Erangel / Miramar · 6 Maç", "result": "upcoming", "date": "2027-01-12" }
+      ]
+    },
+    {
+      "id": "trn-mlbb-1",
+      "game": "mlbb",
+      "name": "MLBB Türkiye Şampiyonası — Kış Kupası",
+      "organizer": "Moonton Community TR",
+      "status": "live",
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-08",
+      "prizePool": "₺150.000",
+      "format": "Grup Aşaması + Playoff · Bo3",
+      "placement": "Grup Lideri (3-0)",
+      "streamUrl": "https://youtube.com/@atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": [
+        { "opponent": "Obsidian Gaming", "scoreUs": 2, "scoreThem": 0, "mapOrStage": "Grup A · Hafta 1", "result": "win", "date": "2026-12-26" },
+        { "opponent": "Stormborn TR", "scoreUs": 2, "scoreThem": 1, "mapOrStage": "Grup A · Hafta 1", "result": "win", "date": "2026-12-29" }
+      ]
+    },
+    {
+      "id": "trn-val-2",
+      "game": "valorant",
+      "name": "Purple Arena Invitational #7",
+      "organizer": "Purple Arena",
+      "status": "completed",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-24",
+      "prizePool": "₺120.000",
+      "format": "8 Takım · Single Elimination",
+      "placement": "1. Şampiyon",
+      "streamUrl": "https://youtube.com/@atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": [
+        { "opponent": "Nightshift", "scoreUs": 2, "scoreThem": 0, "mapOrStage": "Yarı Final", "result": "win", "date": "2026-11-22" },
+        { "opponent": "Solaris Gaming", "scoreUs": 3, "scoreThem": 1, "mapOrStage": "Büyük Final · Bo5", "result": "win", "date": "2026-11-24" }
+      ]
+    },
+    {
+      "id": "trn-pubg-2",
+      "game": "pubg",
+      "name": "Eurasia Drop Cup — Sonbahar",
+      "organizer": "Eurasia Esports",
+      "status": "completed",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-14",
+      "prizePool": "₺100.000",
+      "format": "16 Takım · 12 Maç",
+      "placement": "2. Finalist",
+      "streamUrl": "https://youtube.com/@atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": [
+        { "opponent": "Final Lobi (16 Takım)", "scoreUs": 114, "scoreThem": 121, "mapOrStage": "Toplam Puan", "result": "loss", "date": "2026-10-14" }
+      ]
+    },
+    {
+      "id": "trn-mlbb-2",
+      "game": "mlbb",
+      "name": "Bosphorus MLBB Showdown",
+      "organizer": "Bosphorus Gaming",
+      "status": "upcoming",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-09",
+      "prizePool": "₺90.000",
+      "format": "12 Takım · Swiss + Bo5 Final",
+      "placement": "Kayıtlı",
+      "streamUrl": "https://twitch.tv/atcesports",
+      "bracketUrl": "https://x.com/atcesports",
+      "matches": []
+    }
+  ]
+}

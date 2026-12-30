@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="ag1" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="45%" stop-color="#1A0E30"/>
+      <stop offset="100%" stop-color="#07050C"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C76BFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A020F0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#120B20"/>
+      <stop offset="50%" stop-color="#271347"/>
+      <stop offset="100%" stop-color="#120B20"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#ag1)"/>
+  <!-- Volumetric arena spotlights -->
+  <polygon points="150,0 220,0 320,620 40,620" fill="url(#beam)" opacity="0.45"/>
+  <polygon points="365,0 435,0 590,620 210,620" fill="url(#beam)" opacity="0.55"/>
+  <polygon points="580,0 650,0 760,620 480,620" fill="url(#beam)" opacity="0.45"/>
+
+  <!-- Subtle tactical grid horizon -->
+  <g stroke="#A020F0" stroke-opacity="0.14" stroke-width="1">
+    <line x1="0" y1="540" x2="800" y2="540"/>
+    <line x1="0" y1="590" x2="800" y2="590"/>
+    <line x1="0" y1="650" x2="800" y2="650"/>
+    <line x1="0" y1="720" x2="800" y2="720"/>
+    <line x1="400" y1="500" x2="400" y2="800"/>
+    <line x1="300" y1="500" x2="80" y2="800"/>
+    <line x1="500" y1="500" x2="720" y2="800"/>
+  </g>
+
+  <!-- Giant subtle backdrop ATC label -->
+  <text x="400" y="310" text-anchor="middle" fill="#C76BFF" fill-opacity="0.09" font-family="Poppins, Arial, sans-serif" font-weight="900" font-size="185" letter-spacing="18">ATC</text>
+
+  <!-- 5 Stage Gaming Monitors -->
+  <g fill="#0A0612" stroke="#C76BFF" stroke-width="2.5">
+    <rect x="96" y="425" width="96" height="62" rx="6"/>
+    <rect x="224" y="416" width="98" height="66" rx="6"/>
+    <rect x="351" y="408" width="100" height="70" rx="6"/>
+    <rect x="480" y="416" width="98" height="66" rx="6"/>
+    <rect x="608" y="425" width="96" height="62" rx="6"/>
+  </g>
+  <!-- Glow inside monitors -->
+  <g fill="#A020F0" opacity="0.35">
+    <rect x="104" y="433" width="80" height="46" rx="3"/>
+    <rect x="232" y="424" width="82" height="50" rx="3"/>
+    <rect x="359" y="416" width="84" height="54" rx="3"/>
+    <rect x="488" y="424" width="82" height="50" rx="3"/>
+    <rect x="616" y="433" width="80" height="46" rx="3"/>
+  </g>
+
+  <!-- Curved Stage Desk -->
+  <path d="M40 508 Q400 478 760 508 L780 572 Q400 542 20 572 Z" fill="url(#desk)" stroke="#C76BFF" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Geometric corner brackets -->
+  <path d="M56 106 L56 56 L106 56 M744 106 L744 56 L694 56 M56 694 L56 744 L106 744 M744 694 L744 744 L694 744" stroke="#C76BFF" stroke-width="3" stroke-opacity="0.6"/>
+
+  <!-- Typography overlay -->
+  <text x="400" y="132" text-anchor="middle" fill="#D8B4FE" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="8">ATC ESPORTS · ARENA</text>
+  <text x="400" y="218" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-weight="900" font-size="70" letter-spacing="4">STAGE READY</text>
+  <rect x="310" y="242" width="180" height="4" rx="2" fill="#A020F0"/>
+  <text x="400" y="685" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="6">#ATCWIN</text>
+  <text x="400" y="724" text-anchor="middle" fill="#B9A8CC" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="18" letter-spacing="5">VALORANT · PUBG · MOBILE LEGENDS</text>
+</svg>

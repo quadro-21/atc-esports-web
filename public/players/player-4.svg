@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="fade4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="84%" stop-color="white"/>
+      <stop offset="100%" stop-color="black"/>
+    </linearGradient>
+    <mask id="m4"><rect width="420" height="560" fill="url(#fade4)"/></mask>
+    <linearGradient id="jersey4" x1="65" y1="205" x2="360" y2="555" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C122D"/>
+      <stop offset="50%" stop-color="#0F091B"/>
+      <stop offset="100%" stop-color="#07040C"/>
+    </linearGradient>
+    <linearGradient id="purple4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C76BFF"/>
+      <stop offset="50%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="skin4" x1="160" y1="75" x2="265" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFB496"/>
+      <stop offset="55%" stop-color="#C08F72"/>
+      <stop offset="100%" stop-color="#8F634B"/>
+    </linearGradient>
+    <radialGradient id="rim4" cx="50%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#A020F0" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A020F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g mask="url(#m4)">
+    <ellipse cx="210" cy="235" rx="152" ry="188" fill="url(#rim4)"/>
+
+    <!-- Broad-shouldered pro stance -->
+    <path d="M84 256 C112 226 154 212 178 206 L242 206 C268 212 310 226 336 256 C364 290 374 344 364 406 L342 560 L78 560 L56 406 C46 344 56 290 84 256 Z" fill="url(#jersey4)"/>
+    <path d="M84 256 C112 226 154 212 178 206 M242 206 C268 212 310 226 336 256 C364 290 374 344 364 406" stroke="#C76BFF" stroke-width="2.8" stroke-opacity="0.88"/>
+    <path d="M56 406 C46 344 56 290 84 256" stroke="#A020F0" stroke-width="2" stroke-opacity="0.72"/>
+
+    <!-- Matching Jersey Panels -->
+    <path d="M84 264 L156 218 L174 262 L98 334 Z" fill="url(#purple4)" opacity="0.92"/>
+    <path d="M336 264 L264 218 L246 262 L322 334 Z" fill="url(#purple4)" opacity="0.92"/>
+    <path d="M130 318 L210 368 L290 318 L290 338 L210 388 L130 338 Z" fill="url(#purple4)" opacity="0.34"/>
+    <path d="M168 206 L210 258 L252 206 L240 198 L210 236 L180 198 Z" fill="#A020F0"/>
+    <path d="M178 198 L210 236 L242 198 L234 188 L186 188 Z" fill="#08060D"/>
+
+    <!-- ATC Chest Emblem -->
+    <g transform="translate(244 272) scale(0.46)">
+      <path d="M0 44 L22 0 L34 0 L28 44 Z M39 44 L44 0 L58 0 L54 44 Z M66 44 L70 8 L96 8 L94 20 L80 20 L78 32 L92 32 L90 44 Z" fill="#C76BFF"/>
+    </g>
+
+    <!-- Strong Neck -->
+    <path d="M176 176 L176 214 C192 234 228 234 244 214 L244 176 Z" fill="url(#skin4)"/>
+    <path d="M176 186 C194 206 226 206 244 186 L244 202 C226 218 194 218 176 202 Z" fill="#68412F" opacity="0.5"/>
+
+    <!-- Ears -->
+    <ellipse cx="148" cy="142" rx="10" ry="17" fill="#AB7B60"/>
+    <ellipse cx="272" cy="142" rx="10" ry="17" fill="#AB7B60"/>
+
+    <!-- Head -->
+    <path d="M152 116 C152 70 268 70 268 116 C268 164 244 202 210 205 C176 202 152 164 152 116 Z" fill="url(#skin4)"/>
+
+    <!-- Sharp Buzzcut Hairline -->
+    <path d="M152 118 C150 74 174 52 210 52 C246 52 270 74 268 118 C264 94 252 80 236 78 L184 78 C168 80 156 94 152 118 Z" fill="#231932" opacity="0.9"/>
+    <path d="M168 64 C192 54 228 54 252 64" stroke="#A020F0" stroke-width="2" stroke-opacity="0.32"/>
+
+    <!-- Serious Focused Pro Gaze -->
+    <path d="M167 124 L199 128" stroke="#181020" stroke-width="4.8" stroke-linecap="round"/>
+    <path d="M221 128 L253 124" stroke="#181020" stroke-width="4.8" stroke-linecap="round"/>
+    <ellipse cx="184" cy="136" rx="6" ry="4" fill="#181022"/>
+    <ellipse cx="236" cy="136" rx="6" ry="4" fill="#181022"/>
+    <circle cx="186" cy="135" r="1.5" fill="#E9D5FF"/>
+    <circle cx="238" cy="135" r="1.5" fill="#E9D5FF"/>
+    <path d="M210 135 L206 160 Q210 164 214 160" stroke="#8E634B" stroke-width="2.4" fill="none"/>
+    <path d="M192 178 L228 178" stroke="#684030" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Crossed Arms Foreground -->
+    <path d="M68 372 C90 338 140 328 194 352 L306 398 C334 410 348 440 322 470 L224 470 L88 430 C64 422 56 394 68 372 Z" fill="#150E24" stroke="#3D1C66" stroke-width="2"/>
+    <path d="M352 372 C330 338 280 328 226 352 L114 398 C86 410 72 440 98 470 L212 472 L334 430 C358 422 364 394 352 372 Z" fill="#1A112C" stroke="#C76BFF" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M64 368 L116 346 L124 362 L72 384 Z" fill="url(#purple4)"/>
+    <path d="M356 368 L304 346 L296 362 L348 384 Z" fill="url(#purple4)"/>
+    <path d="M124 396 L214 364 C236 356 260 368 252 390 L182 426 L124 420 Z" fill="url(#skin4)"/>
+    <path d="M296 396 L216 368 C196 362 180 376 190 396 L250 428 L296 420 Z" fill="#B58468"/>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" fill="none">
+  <defs>
+    <linearGradient id="fade5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="84%" stop-color="white"/>
+      <stop offset="100%" stop-color="black"/>
+    </linearGradient>
+    <mask id="m5"><rect width="420" height="560" fill="url(#fade5)"/></mask>
+    <linearGradient id="jersey5" x1="75" y1="205" x2="355" y2="555" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#211535"/>
+      <stop offset="50%" stop-color="#120C20"/>
+      <stop offset="100%" stop-color="#08050E"/>
+    </linearGradient>
+    <linearGradient id="purple5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D896FF"/>
+      <stop offset="50%" stop-color="#A020F0"/>
+      <stop offset="100%" stop-color="#581C87"/>
+    </linearGradient>
+    <linearGradient id="skin5" x1="160" y1="80" x2="265" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAC4AB"/>
+      <stop offset="55%" stop-color="#CC9E80"/>
+      <stop offset="100%" stop-color="#9E7158"/>
+    </linearGradient>
+    <radialGradient id="rim5" cx="50%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#C76BFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A020F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g mask="url(#m5)">
+    <ellipse cx="210" cy="240" rx="145" ry="185" fill="url(#rim5)"/>
+
+    <!-- Athletic relaxed stance with slight confident lean -->
+    <path d="M98 256 C124 228 160 216 180 210 L244 210 C266 216 300 230 326 258 C352 288 364 342 356 410 L338 560 L86 560 L66 410 C56 344 72 286 98 256 Z" fill="url(#jersey5)"/>
+    <path d="M98 256 C124 228 160 216 180 210 M244 210 C266 216 300 230 326 258 C352 288 364 342 356 410" stroke="#C76BFF" stroke-width="2.6" stroke-opacity="0.88"/>
+    <path d="M66 410 C56 344 72 286 98 256" stroke="#A020F0" stroke-width="2" stroke-opacity="0.72"/>
+
+    <!-- Matching Shoulder Panels + Glowing Violet Trim -->
+    <path d="M94 264 L158 220 L176 264 L106 330 Z" fill="url(#purple5)" opacity="0.92"/>
+    <path d="M326 264 L262 220 L244 264 L314 330 Z" fill="url(#purple5)" opacity="0.92"/>
+    <path d="M128 310 L210 360 L292 310 L292 328 L210 378 L128 328 Z" fill="url(#purple5)" opacity="0.32"/>
+
+    <!-- Collar -->
+    <path d="M168 210 L210 262 L252 210 L242 204 L210 240 L178 204 Z" fill="#A020F0"/>
+    <path d="M178 204 L210 240 L242 204 L236 194 L184 194 Z" fill="#08060D"/>
+
+    <!-- ATC Chest Emblem -->
+    <g transform="translate(242 276) scale(0.46)">
+      <path d="M0 44 L22 0 L34 0 L28 44 Z M39 44 L44 0 L58 0 L54 44 Z M66 44 L70 8 L96 8 L94 20 L80 20 L78 32 L92 32 L90 44 Z" fill="#D8B4FE"/>
+    </g>
+
+    <!-- Neck -->
+    <path d="M180 182 L180 218 C194 236 226 236 240 218 L240 182 Z" fill="url(#skin5)"/>
+    <path d="M180 190 C196 208 224 208 240 190 L240 206 C224 222 196 222 180 206 Z" fill="#754D39" opacity="0.46"/>
+
+    <!-- Ears -->
+    <ellipse cx="150" cy="144" rx="10" ry="17" fill="#BC8C70"/>
+    <ellipse cx="270" cy="144" rx="10" ry="17" fill="#BC8C70"/>
+
+    <!-- Head -->
+    <path d="M154 122 C154 78 266 78 266 122 C266 168 242 204 210 207 C178 204 154 168 154 122 Z" fill="url(#skin5)"/>
+
+    <!-- Styled Parted Hair -->
+    <path d="M148 124 C146 72 170 46 212 44 C254 46 274 72 272 124 C266 102 254 88 232 82 C214 78 202 86 196 92 C182 82 162 94 148 124 Z" fill="#20162E"/>
+    <path d="M196 52 C218 44 246 50 262 70 C244 60 220 56 196 52 Z" fill="#8B5CF6" opacity="0.42"/>
+
+    <!-- Confident Grin -->
+    <path d="M170 126 Q186 120 199 125" stroke="#1E1428" stroke-width="4" stroke-linecap="round"/>
+    <path d="M221 125 Q234 120 250 126" stroke="#1E1428" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="185" cy="137" rx="6" ry="4" fill="#1C1426"/>
+    <ellipse cx="235" cy="137" rx="6" ry="4" fill="#1C1426"/>
+    <circle cx="187" cy="136" r="1.5" fill="#F3E8FF"/>
+    <circle cx="237" cy="136" r="1.5" fill="#F3E8FF"/>
+    <path d="M210 136 L206 160 Q210 164 214 160" stroke="#9B6E54" stroke-width="2.2" fill="none"/>
+    <path d="M192 177 Q210 186 229 175" stroke="#754938" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Left arm angled toward hip -->
+    <path d="M74 352 C56 382 64 426 112 464 L126 442 C96 416 92 390 104 366 Z" fill="#180F28" stroke="#C76BFF" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M72 362 L106 374 L102 388 L68 376 Z" fill="url(#purple5)"/>
+    <!-- Right arm relaxed -->
+    <path d="M348 352 L310 374 L322 512 L358 486 Z" fill="#160E25" stroke="#3D1C66" stroke-width="2"/>
+    <path d="M350 368 L314 384 L316 398 L352 382 Z" fill="url(#purple5)"/>
+  </g>
+</svg>

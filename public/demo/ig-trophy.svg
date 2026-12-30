@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="trbg" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#6B21A8"/>
+      <stop offset="48%" stop-color="#1A0B33"/>
+      <stop offset="100%" stop-color="#07040C"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="280" y1="220" x2="520" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5D0FE"/>
+      <stop offset="45%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#581C87"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#trbg)"/>
+  <!-- Radiant halo -->
+  <circle cx="400" cy="360" r="220" fill="#A020F0" opacity="0.14"/>
+  <circle cx="400" cy="360" r="165" stroke="#C76BFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 10"/>
+
+  <!-- Floating embers -->
+  <g fill="#E9D5FF">
+    <circle cx="170" cy="240" r="4" opacity="0.6"/>
+    <circle cx="620" cy="210" r="5" opacity="0.5"/>
+    <circle cx="240" cy="520" r="3" opacity="0.7"/>
+    <circle cx="590" cy="490" r="4" opacity="0.6"/>
+    <circle cx="140" cy="410" r="3" opacity="0.4"/>
+    <circle cx="660" cy="360" r="3.5" opacity="0.5"/>
+  </g>
+
+  <!-- Stylized Trophy Silhouette -->
+  <path d="M310 240 H490 L470 370 C464 416 436 446 400 446 C364 446 336 416 330 370 Z" fill="url(#cup)" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M318 265 H270 C266 320 290 364 334 368" stroke="#D8B4FE" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M482 265 H530 C534 320 510 364 466 368" stroke="#D8B4FE" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <rect x="382" y="446" width="36" height="58" fill="url(#cup)"/>
+  <path d="M332 504 H468 L484 544 H316 Z" fill="#1F0D3D" stroke="#C76BFF" stroke-width="2.5"/>
+
+  <!-- Corner Brackets -->
+  <path d="M56 106 L56 56 L106 56 M744 106 L744 56 L694 56 M56 694 L56 744 L106 744 M744 694 L744 744 L694 744" stroke="#C76BFF" stroke-width="3" stroke-opacity="0.6"/>
+
+  <!-- Typography -->
+  <text x="400" y="138" text-anchor="middle" fill="#D8B4FE" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="22" letter-spacing="8">PURPLE ARENA #7</text>
+  <text x="400" y="642" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-weight="900" font-size="66" letter-spacing="6">CHAMPIONS</text>
+  <text x="400" y="698" text-anchor="middle" fill="#C76BFF" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="6">ATC ESPORTS · #ATCWIN</text>
+</svg>
